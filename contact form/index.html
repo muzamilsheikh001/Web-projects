@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+    <div class="form-card">
+        <h2>Get in Touch</h2>
+        <p class="subtitle">We would love to hear from you</p>
+
+        <form id="contactForm">
+
+            <div class="form-control">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Your full name">
+            </div>
+
+            <div class="form-control">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="example@email.com">
+            </div>
+
+            <div class="form-control">
+                <label for="phone">Phone Number</label>
+                <input type="number" id="phone" placeholder="03XXXXXXXXX">
+            </div>
+
+            <div class="form-control">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Type your message here..."></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+            <p id="msg"></p>
+
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

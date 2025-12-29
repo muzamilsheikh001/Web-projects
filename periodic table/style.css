@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Disable scrolling completely */
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+}
+
+/* Main container scaled slightly */
+.container {
+    padding: 6px;
+    text-align: center;
+    transform: scale(0.85);           /* slightly more compact */
+    transform-origin: top center;
+}
+
+/* Main periodic table */
+.table-grid {
+    display: grid;
+    grid-template-columns: repeat(18, minmax(50px, 1fr));
+    gap: 4px;
+}
+
+/* Section titles */
+h1 {
+    margin: 6px 0 10px;
+    font-size: 26px;
+}
+
+h3 {
+    margin: 8px 0 4px;  /* pull series upward */
+}
+
+/* Lanthanide & Actinide grids */
+.series-grid {
+    display: grid;
+    grid-template-columns: repeat(15, minmax(50px, 1fr));
+    gap: 4px;
+    margin-bottom: 6px;   /* reduce vertical space */
+}
+
+/* Element cards */
+.element {
+    background: white;
+    color: black;
+    padding: 4px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Controlled hover (no overflow) */
+.element:hover {
+    transform: scale(1.06);
+}
+
+/* Text sizes */
+.atomic-number { font-size: 9px; }
+.symbol { font-size: 17px; font-weight: bold; }
+.name { font-size: 9.5px; }
+.mass { font-size: 8.5px; }
+
+/* Element categories */
+.metal { background-color: #ffd166; }
+.nonmetal { background-color: #06d6a0; }
+.noble { background-color: #118ab2; color: white; }
+
+/* Mobile fallback */
+@media (max-width: 760px) {
+    .container {
+        transform: scale(0.72);
+    }
+
+    .table-grid {
+        grid-template-columns: repeat(9, 1fr);
+    }
+
+    .series-grid {
+        grid-template-columns: repeat(8, 1fr);
+    }
+}
